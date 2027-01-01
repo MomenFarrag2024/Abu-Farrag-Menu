@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme { --color-brand: #143a7b; --color-gold: #c9982e; --color-paper: #faf8f3; }
+html { scroll-behavior: smooth; }
+body { background: var(--color-paper); color: #1d2130; }
+.pulse { animation: pulse 2.5s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 #c9982eaa; } 70%, 100% { box-shadow: 0 0 0 14px #c9982e00; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .pulse { animation: none; } }
