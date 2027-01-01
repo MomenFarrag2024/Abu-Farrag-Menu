@@ -24,7 +24,7 @@ export default function Page() {
       <header className="border-b-4 border-gold bg-brand px-5 py-12 text-center text-white">
         <h1 className="text-5xl font-black">أبو فراج</h1>
         <p className="mt-1 text-2xl font-bold text-gold">كشري وحلواني</p>
-        <p className="mx-auto mt-4 max-w-md">أهلاً بيكم. كل الأصناف والأسعار قدامكم، ولطلب التوصيل في بلبيس كلمونا.</p>
+        <p className="mx-auto mt-4 max-w-md">لسنا الوحيدون ولاكننا المتميزون</p>
         <a href="#menu" className="mt-6 inline-block rounded-full bg-gold px-7 py-3 font-extrabold text-brand">شوف المنيو</a>
       </header>
       <main><MenuBrowser images={images} /></main>
